@@ -1,0 +1,13 @@
+POST http://localhost/sistema/usuario.php
+Content-Type: application/application/json
+
+{
+    "nome": "Caio",
+    "sobrenome": "Freitas",
+    "email": "caifreitas1412@email.com",
+    "telefone": "(31) 93492-8503"
+}
+
+GET http://localhost/sistema/usuario.php
+
+GET http://localhost/sistema/usuario.php?id=1
